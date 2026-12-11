@@ -1,5 +1,5 @@
-// 由 maccms-source-checker 自动生成于 2026-12-10T14:45:57.362Z
-// 检测通过 36/54 个接口。仅用于个人学习研究。
+// 由 maccms-source-checker 自动生成于 2026-12-11T15:36:46.384Z
+// 检测通过 34/54 个接口。仅用于个人学习研究。
 const CUSTOMER_SITES = {
     juliang: {
         api: 'https://api.juliang.live/api/provide/vod',
@@ -65,10 +65,6 @@ const CUSTOMER_SITES = {
         api: 'https://api.ukuapi.com/api.php/provide/vod',
         name: 'U酷资源',
     },
-    s360zy: {
-        api: 'https://360zy.com/api.php/provide/vod',
-        name: '360采集',
-    },
     wujinapi2: {
         api: 'https://api.wujinapi.net/api.php/provide/vod',
         name: '无尽采集',
@@ -128,10 +124,6 @@ const CUSTOMER_SITES = {
     bfzy2: {
         api: 'https://bfzy2.tv/api.php/provide/vod',
         name: '暴风┃资源',
-    },
-    qlys: {
-        api: 'https://www.qlys.cc/api.php/provide/vod',
-        name: '麒麟┃影音',
     },
     mdzyapi: {
         api: 'https://www.mdzyapi.com/api.php/provide/vod',

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T14:45:57.362Z",
-  "count": 36,
+  "updated": "2026-12-11T15:36:46.384Z",
+  "count": 34,
   "apis": [
     {
       "name": "巨量资源",
@@ -67,10 +67,6 @@
       "api": "https://api.ukuapi.com/api.php/provide/vod"
     },
     {
-      "name": "360采集",
-      "api": "https://360zy.com/api.php/provide/vod"
-    },
-    {
       "name": "无尽采集",
       "api": "https://api.wujinapi.net/api.php/provide/vod"
     },
@@ -129,10 +125,6 @@
     {
       "name": "暴风┃资源",
       "api": "https://bfzy2.tv/api.php/provide/vod"
-    },
-    {
-      "name": "麒麟┃影音",
-      "api": "https://www.qlys.cc/api.php/provide/vod"
     },
     {
       "name": "🥬魔都资源",
