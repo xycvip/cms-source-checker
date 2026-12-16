@@ -1,7 +1,7 @@
 {
   "name": "星辰TVBox 每日实测源（点播+直播）",
-  "notes": "检测时间 2026-12-15T19:46:47.827Z；点播 44 个实测可用接口，直播 5 个可用源。仅供学习研究，请勿商用。",
-  "updated": "2026-12-15T19:46:47.827Z",
+  "notes": "检测时间 2026-12-16T11:53:26.046Z；点播 43 个实测可用接口，直播 1 个可用源。仅供学习研究，请勿商用。",
+  "updated": "2026-12-16T11:53:26.046Z",
   "sites": [
     {
       "key": "s1",
@@ -365,15 +365,6 @@
     },
     {
       "key": "s41",
-      "name": "HG┃资源",
-      "type": 1,
-      "api": "https://hong.hgyx.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s42",
       "name": "🥬魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -382,7 +373,7 @@
       "filterable": 1
     },
     {
-      "key": "s43",
+      "key": "s42",
       "name": "🥬最大资源",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -391,7 +382,7 @@
       "filterable": 1
     },
     {
-      "key": "s44",
+      "key": "s43",
       "name": "🍀┃天堂┃资源",
       "type": 1,
       "api": "https://api.dyttcj.com/api.php/provide/vod",
@@ -401,26 +392,6 @@
     }
   ],
   "lives": [
-    {
-      "name": "广东电信IPTV（90台）",
-      "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
-    },
-    {
-      "name": "聚合直播IPTV4（279台）",
-      "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
-    },
-    {
-      "name": "直播聚合lite（7645台）",
-      "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/bbxx365_lite.txt"
-    },
-    {
-      "name": "全球中文台（519台）",
-      "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
-    },
     {
       "name": "肥羊IPv6（82台）",
       "type": 0,
