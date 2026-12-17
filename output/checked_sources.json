@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:53:26.046Z",
+  "updated": "2026-12-17T06:24:41.459Z",
   "mode": "full",
   "summary": {
     "total": 60,
@@ -20,10 +20,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 18,
       "sampleName": "三体与刘慈欣",
-      "searchMs": 545,
+      "searchMs": 569,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:54.443Z",
+      "checkedAt": "2026-12-17T06:24:08.197Z",
       "key": "juliang"
     },
     {
@@ -34,10 +34,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 1000,
       "sampleName": "三体真人版",
-      "searchMs": 298,
+      "searchMs": 495,
       "playCheck": "fail(HTTP 404)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:54.445Z",
+      "checkedAt": "2026-12-17T06:24:08.198Z",
       "key": "bfzyapi"
     },
     {
@@ -48,10 +48,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 1000,
       "sampleName": "三体2023",
-      "searchMs": 348,
-      "playCheck": "fail(HTTP 404)",
+      "searchMs": 329,
+      "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:54.445Z",
+      "checkedAt": "2026-12-17T06:24:08.199Z",
       "key": "lziapi"
     },
     {
@@ -65,7 +65,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:54.446Z"
+      "checkedAt": "2026-12-17T06:24:08.199Z"
     },
     {
       "name": "闪电资源",
@@ -78,7 +78,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:52:54.447Z"
+      "checkedAt": "2026-12-17T06:24:08.200Z"
     },
     {
       "name": "光速资源",
@@ -88,10 +88,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 93,
+      "searchMs": 140,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:54.447Z",
+      "checkedAt": "2026-12-17T06:24:08.201Z",
       "key": "guangsuapi"
     },
     {
@@ -102,10 +102,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 191,
+      "searchMs": 69,
       "playCheck": "ok",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:52:54.448Z",
+      "checkedAt": "2026-12-17T06:24:08.202Z",
       "key": "jyzyapi"
     },
     {
@@ -116,10 +116,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 236,
+      "searchMs": 227,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:54.449Z",
+      "checkedAt": "2026-12-17T06:24:08.202Z",
       "key": "subocaiji"
     },
     {
@@ -130,10 +130,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 272,
+      "searchMs": 184,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:55.094Z",
+      "checkedAt": "2026-12-17T06:24:08.881Z",
       "key": "hongniuzy2"
     },
     {
@@ -144,10 +144,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 199,
+      "searchMs": 281,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:55.102Z",
+      "checkedAt": "2026-12-17T06:24:08.931Z",
       "key": "hhzyapi"
     },
     {
@@ -158,10 +158,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 255,
+      "searchMs": 200,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:55.201Z",
+      "checkedAt": "2026-12-17T06:24:09.126Z",
       "key": "huyaapi"
     },
     {
@@ -172,10 +172,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 8,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 188,
+      "searchMs": 131,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:55.983Z",
+      "checkedAt": "2026-12-17T06:24:10.086Z",
       "key": "jszyapi"
     },
     {
@@ -186,10 +186,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 3,
       "sampleName": "三体第一季",
-      "searchMs": 88,
+      "searchMs": 44,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:56.050Z",
+      "checkedAt": "2026-12-17T06:24:10.116Z",
       "key": "ffzyapi"
     },
     {
@@ -200,10 +200,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 3,
       "sampleName": "三体修大闹西方魔法学院",
-      "searchMs": 111,
+      "searchMs": 105,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:56.102Z",
+      "checkedAt": "2026-12-17T06:24:10.171Z",
       "key": "moduapi"
     },
     {
@@ -214,10 +214,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 7,
       "sampleName": "三体剧版",
-      "searchMs": 369,
+      "searchMs": 419,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:56.238Z",
+      "checkedAt": "2026-12-17T06:24:10.425Z",
       "key": "rycjapi"
     },
     {
@@ -228,10 +228,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 2,
       "sampleName": "三体2023",
-      "searchMs": 64,
+      "searchMs": 57,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:56.788Z",
+      "checkedAt": "2026-12-17T06:24:10.807Z",
       "key": "dyttzyapi"
     },
     {
@@ -245,7 +245,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:56.844Z"
+      "checkedAt": "2026-12-17T06:24:11.233Z"
     },
     {
       "name": "U酷资源",
@@ -255,10 +255,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 5,
       "sampleName": "三体 第一季",
-      "searchMs": 76,
+      "searchMs": 90,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:57.187Z",
+      "checkedAt": "2026-12-17T06:24:11.400Z",
       "key": "ukuapi"
     },
     {
@@ -269,10 +269,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 6,
       "sampleName": "三体",
-      "searchMs": 155,
+      "searchMs": 142,
       "playCheck": "fail(HTTP 502)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:57.732Z",
+      "checkedAt": "2026-12-17T06:24:11.421Z",
       "key": "s360zy"
     },
     {
@@ -281,12 +281,12 @@
       "upstream": "tvbox-config",
       "status": "ok",
       "reason": "搜索/详情/播放地址均正常",
-      "total": 127470,
-      "sampleName": "逆位恋人",
-      "searchMs": 193,
+      "total": 127549,
+      "sampleName": "出租特警",
+      "searchMs": 158,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:57.737Z",
+      "checkedAt": "2026-12-17T06:24:11.972Z",
       "key": "wujinapi"
     },
     {
@@ -295,12 +295,12 @@
       "upstream": "tvbox-config",
       "status": "ok",
       "reason": "搜索/详情/播放地址均正常",
-      "total": 127470,
-      "sampleName": "逆位恋人",
-      "searchMs": 153,
+      "total": 127549,
+      "sampleName": "出租特警",
+      "searchMs": 127,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:57.992Z",
+      "checkedAt": "2026-12-17T06:24:12.635Z",
       "key": "wujinapi2"
     },
     {
@@ -311,10 +311,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 16,
+      "searchMs": 24,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:59.288Z",
+      "checkedAt": "2026-12-17T06:24:13.243Z",
       "key": "guangsuapi2"
     },
     {
@@ -325,10 +325,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 290,
+      "searchMs": 306,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:59.442Z",
+      "checkedAt": "2026-12-17T06:24:15.130Z",
       "key": "xinlangapi"
     },
     {
@@ -342,7 +342,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:59.497Z"
+      "checkedAt": "2026-12-17T06:24:15.317Z"
     },
     {
       "name": "ckzy采集",
@@ -352,10 +352,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 2,
       "sampleName": "妖艳西游记",
-      "searchMs": 107,
+      "searchMs": 117,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:59.635Z",
+      "checkedAt": "2026-12-17T06:24:15.344Z",
       "key": "ckzy"
     },
     {
@@ -369,7 +369,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:59.651Z"
+      "checkedAt": "2026-12-17T06:24:15.350Z"
     },
     {
       "name": "新4K采集",
@@ -379,10 +379,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 1,
       "sampleName": "后西游记 第一季",
-      "searchMs": 272,
+      "searchMs": 268,
       "playCheck": "no-m3u8(mp4)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:52:59.726Z",
+      "checkedAt": "2026-12-17T06:24:15.363Z",
       "key": "qijiyun"
     },
     {
@@ -393,10 +393,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 3,
       "sampleName": "三体第一季",
-      "searchMs": 50,
+      "searchMs": 35,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:52:59.800Z",
+      "checkedAt": "2026-12-17T06:24:15.483Z",
       "key": "ffzyapi2"
     },
     {
@@ -410,7 +410,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:00.057Z"
+      "checkedAt": "2026-12-17T06:24:15.494Z"
     },
     {
       "name": "快帆",
@@ -423,7 +423,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:00.140Z"
+      "checkedAt": "2026-12-17T06:24:15.817Z"
     },
     {
       "name": "乐视",
@@ -436,7 +436,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:00.300Z"
+      "checkedAt": "2026-12-17T06:24:15.828Z"
     },
     {
       "name": "影视 | 天涯",
@@ -449,7 +449,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:00.358Z"
+      "checkedAt": "2026-12-17T06:24:15.866Z"
     },
     {
       "name": "影视 | 非凡[直连]",
@@ -459,10 +459,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 3,
       "sampleName": "三体第一季",
-      "searchMs": 324,
+      "searchMs": 58,
       "playCheck": "fail(HTTP 403)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:00.487Z",
+      "checkedAt": "2026-12-17T06:24:15.924Z",
       "key": "ffzy"
     },
     {
@@ -471,12 +471,12 @@
       "upstream": "xiaoma",
       "status": "no_play_url",
       "reason": "详情未返回可播放地址",
-      "total": 66109,
-      "sampleName": "我在末世搬金砖动态漫画",
-      "searchMs": 702,
+      "total": 66120,
+      "sampleName": "开心锤锤",
+      "searchMs": 695,
       "playCheck": "skipped",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:00.522Z"
+      "checkedAt": "2026-12-17T06:24:15.952Z"
     },
     {
       "name": "️天堂┃采集",
@@ -486,10 +486,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 2,
       "sampleName": "三体2023",
-      "searchMs": 64,
+      "searchMs": 53,
       "playCheck": "fail(HTTP 403)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:00.609Z",
+      "checkedAt": "2026-12-17T06:24:16.018Z",
       "key": "dyttzyapi2"
     },
     {
@@ -500,10 +500,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 108,
+      "searchMs": 110,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:00.765Z",
+      "checkedAt": "2026-12-17T06:24:16.180Z",
       "key": "xinlangapi2"
     },
     {
@@ -514,10 +514,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 3,
       "sampleName": "三体第一季",
-      "searchMs": 62,
+      "searchMs": 45,
       "playCheck": "fail(HTTP 403)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:00.775Z",
+      "checkedAt": "2026-12-17T06:24:16.346Z",
       "key": "ffzy5"
     },
     {
@@ -531,7 +531,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:00.908Z"
+      "checkedAt": "2026-12-17T06:24:16.348Z"
     },
     {
       "name": "金鹰┃资源",
@@ -541,10 +541,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 76,
+      "searchMs": 61,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:01.045Z",
+      "checkedAt": "2026-12-17T06:24:16.655Z",
       "key": "jyzyapi2"
     },
     {
@@ -555,10 +555,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 581,
+      "searchMs": 566,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:01.279Z",
+      "checkedAt": "2026-12-17T06:24:16.851Z",
       "key": "subocj"
     },
     {
@@ -572,7 +572,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:01.322Z"
+      "checkedAt": "2026-12-17T06:24:17.218Z"
     },
     {
       "name": "暴风┃镜像",
@@ -582,10 +582,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 1000,
       "sampleName": "三体真人版",
-      "searchMs": 240,
+      "searchMs": 270,
       "playCheck": "fail(HTTP 404)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:01.526Z",
+      "checkedAt": "2026-12-17T06:24:17.241Z",
       "key": "bfzy2"
     },
     {
@@ -596,10 +596,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 9,
       "sampleName": "后西游记第一季",
-      "searchMs": 994,
-      "playCheck": "fail(HTTP 403)",
+      "searchMs": 949,
+      "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:01.807Z",
+      "checkedAt": "2026-12-17T06:24:17.578Z",
       "key": "qlys"
     },
     {
@@ -610,10 +610,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 5,
       "sampleName": "三体第一季国语",
-      "searchMs": 218,
-      "playCheck": "fail(HTTP 403)",
+      "searchMs": 200,
+      "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:01.833Z",
+      "checkedAt": "2026-12-17T06:24:17.662Z",
       "key": "yyzytv"
     },
     {
@@ -624,10 +624,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 11,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 133,
+      "searchMs": 86,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:02.246Z",
+      "checkedAt": "2026-12-17T06:24:17.718Z",
       "key": "huyazy"
     },
     {
@@ -638,10 +638,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 5,
       "sampleName": "三体 第一季",
-      "searchMs": 59,
+      "searchMs": 64,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:02.389Z",
+      "checkedAt": "2026-12-17T06:24:17.800Z",
       "key": "ukuapi88"
     },
     {
@@ -652,10 +652,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 1000,
       "sampleName": "三体2023",
-      "searchMs": 212,
-      "playCheck": "fail(HTTP 404)",
+      "searchMs": 357,
+      "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:02.782Z",
+      "checkedAt": "2026-12-17T06:24:17.927Z",
       "key": "lzizy8"
     },
     {
@@ -666,10 +666,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 6,
       "sampleName": "三体2023",
-      "searchMs": 1104,
+      "searchMs": 1117,
       "playCheck": "fail(HTTP 403)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:02.855Z",
+      "checkedAt": "2026-12-17T06:24:17.989Z",
       "key": "jjzyapi"
     },
     {
@@ -680,10 +680,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 8,
       "sampleName": "三体第二季（预告片）",
-      "searchMs": 167,
+      "searchMs": 177,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:02.933Z",
+      "checkedAt": "2026-12-17T06:24:18.213Z",
       "key": "jisuziyuan"
     },
     {
@@ -694,10 +694,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 7,
       "sampleName": "我的三体",
-      "searchMs": 431,
+      "searchMs": 426,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:02.935Z",
+      "checkedAt": "2026-12-17T06:24:18.736Z",
       "key": "changzhang"
     },
     {
@@ -708,10 +708,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 2,
       "sampleName": "三体2023",
-      "searchMs": 338,
+      "searchMs": 378,
       "playCheck": "fail(HTTP 403)",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:03.287Z",
+      "checkedAt": "2026-12-17T06:24:18.820Z",
       "key": "dyttzy5"
     },
     {
@@ -722,10 +722,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 24,
       "sampleName": "三体",
-      "searchMs": 3407,
+      "searchMs": 2998,
       "playCheck": "fail(UND_ERR_SOCKET)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:03.610Z",
+      "checkedAt": "2026-12-17T06:24:19.063Z",
       "key": "jzcbed"
     },
     {
@@ -739,7 +739,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:03.727Z"
+      "checkedAt": "2026-12-17T06:24:19.121Z"
     },
     {
       "name": "天天┃影视",
@@ -752,7 +752,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": true,
-      "checkedAt": "2026-12-16T11:53:03.989Z"
+      "checkedAt": "2026-12-17T06:24:19.585Z"
     },
     {
       "name": "闪电┃二号",
@@ -765,7 +765,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:04.079Z"
+      "checkedAt": "2026-12-17T06:24:19.699Z"
     },
     {
       "name": "🥬牛牛资源",
@@ -778,7 +778,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:04.494Z"
+      "checkedAt": "2026-12-17T06:24:19.706Z"
     },
     {
       "name": "🥬丫丫资源",
@@ -791,7 +791,7 @@
       "searchMs": null,
       "playCheck": "skipped",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:04.823Z"
+      "checkedAt": "2026-12-17T06:24:20.186Z"
     },
     {
       "name": "🥬魔都资源",
@@ -801,10 +801,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 3,
       "sampleName": "三体修大闹西方魔法学院",
-      "searchMs": 204,
+      "searchMs": 102,
       "playCheck": "ok",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:04.957Z",
+      "checkedAt": "2026-12-17T06:24:20.209Z",
       "key": "mdzyapi"
     },
     {
@@ -813,12 +813,12 @@
       "upstream": "fengdou",
       "status": "ok",
       "reason": "搜索/详情/播放地址均正常",
-      "total": 127196,
-      "sampleName": "家庭关系证明书",
-      "searchMs": 41,
+      "total": 127236,
+      "sampleName": "大逃脱：都市怪谈",
+      "searchMs": 232,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:05.193Z",
+      "checkedAt": "2026-12-17T06:24:20.630Z",
       "key": "zuidapi"
     },
     {
@@ -829,10 +829,10 @@
       "reason": "搜索/详情/播放地址均正常",
       "total": 2,
       "sampleName": "三体2023",
-      "searchMs": 69,
+      "searchMs": 40,
       "playCheck": "fail(HTTP 403)",
       "insecure": false,
-      "checkedAt": "2026-12-16T11:53:05.338Z",
+      "checkedAt": "2026-12-17T06:24:20.733Z",
       "key": "dyttcj"
     }
   ],
@@ -879,7 +879,7 @@
       "probeTotal": 8,
       "probeRatio": 13,
       "status": "ok",
-      "ms": 1590,
+      "ms": 1759,
       "comment": "肥羊直播（外部域名，不走 GitHub 加速；IPv6 网络环境可用性最佳，附带 EPG）"
     }
   ]
